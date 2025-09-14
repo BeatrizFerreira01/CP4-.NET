@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>GeoMasterApi</name>
+    </assembly>
+    <members>
+        <member name="M:GeoMasterApi.Controllers.CalculosController.Area(GeoMasterApi.DTOs.ShapeRequestDto)">
+            <summary>Calcula a área da forma.</summary>
+            <remarks>
+            Exemplos:
+            { "type": "circulo", "raio": 5 }
+            { "type": "retangulo", "largura": 3, "altura": 4 }
+            </remarks>
+        </member>
+        <member name="M:GeoMasterApi.Controllers.CalculosController.Perimetro(GeoMasterApi.DTOs.ShapeRequestDto)">
+            <summary>Calcula o perímetro da forma 2D.</summary>
+        </member>
+        <member name="M:GeoMasterApi.Controllers.CalculosController.Volume(GeoMasterApi.DTOs.ShapeRequestDto)">
+            <summary>Calcula o volume da forma 3D.</summary>
+        </member>
+        <member name="M:GeoMasterApi.Controllers.CalculosController.AreaSuperficial(GeoMasterApi.DTOs.ShapeRequestDto)">
+            <summary>Calcula a área superficial da forma 3D.</summary>
+            <remarks>Ex.: { "type": "esfera", "raio": 2.5 }</remarks>
+        </member>
+        <member name="M:GeoMasterApi.Controllers.ValidacoesController.FormaContida(GeoMasterApi.DTOs.FormaContidaRequestDto)">
+            <summary>Verifica se a forma interna cabe na forma externa.</summary>
+            <remarks>
+            Exemplo de corpo:
+            {
+              "externa": { "type": "retangulo", "largura": 10, "altura": 10 },
+              "interna": { "type": "circulo", "raio": 5 }
+            }
+            </remarks>
+        </member>
+    </members>
+</doc>

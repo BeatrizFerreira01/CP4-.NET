@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "zS7WRGMy6NdNXNpSbrPfDMYZ6dSWNooj/5gvgg6HBWc=",
+  "Source": "GeoMasterApi",
+  "BasePath": "_content/GeoMasterApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
